@@ -5,14 +5,14 @@
   "cohort": "Promotion 2026–2027",
   "week_label": "Semaine du 30 novembre au 6 décembre 2026",
   "week_file_label": "semaine_30_06_dec_2026_mba_ag",
-  "updated_label": "27 novembre 2026",
+  "updated_label": "2 décembre 2026",
   "is_new": true,
-  "published_at": "2026-11-20T16:30:00Z",
-  "week_message": "Trois séances prévues cette semaine.",
+  "published_at": "2026-12-02T09:24:00Z",
+  "week_message": "Les séances d’Anglais des affaires et de Droit des affaires ont été interverties cette semaine.",
   "information_blocks": [
     {
-      "title": "📌 Focus de la semaine : Comptabilité, Anglais des affaires & Droit des affaires",
-      "text": "Chers auditeurs de MBA AG,\n\n• Mercredi 02/12 (18h00–20h30 GMT) : Comptabilité générale avec Dr Mouhamadou DIA.\n• Jeudi 03/12 (18h00–20h30 GMT) : Anglais des affaires avec M. Ignace KPATAKPANI (séance commune avec MBA GP).\n• Vendredi 04/12 (18h00–20h30 GMT) : Droit des affaires avec Dr Pierre Edoh GABIAM. La séance pourrait être avancée au lundi ou au mardi selon la disponibilité de l'enseignant.\n• Accès aux cours : rejoignez chaque séance depuis votre espace de cours Moodle, où se trouvent aussi les supports et consignes.",
+      "title": "📌 Focus de la semaine : Comptabilité, Droit des affaires & Anglais des affaires",
+      "text": "Chers auditeurs de MBA AG,\n\nNote : les séances de Droit des affaires et d'Anglais des affaires ont été interverties cette semaine.\n• Mercredi 02/12 (18h00–20h30 GMT) : Comptabilité générale avec Dr Mouhamadou DIA (confirmée).\n• Jeudi 03/12 (18h00–20h30 GMT) : Droit des affaires avec Dr Pierre Edoh GABIAM (séance à confirmer).\n• Vendredi 04/12 (18h00–20h30 GMT) : Anglais des affaires avec M. Ignace KPATAKPANI (confirmée).\n• Accès aux cours : rejoignez chaque séance depuis votre espace de cours Moodle, où se trouvent aussi les supports et consignes.",
       "link": "https://formations.cesagonline.com/",
       "link_label": "Accéder à Moodle CESAG"
     }
@@ -25,9 +25,9 @@
       "end": "20:30",
       "duration": "2h30",
       "type": "Cours",
-      "title": "MBAAG 9.3.1 - Comptabilité générale 26-27",
+      "title": "MBAAG 9.3.1 — Comptabilité générale 26–27",
       "teacher": "DR MOUHAMADOU DIA",
-      "status": "pending",
+      "status": "confirmed",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1730",
       "room": "",
       "notes": "Accès à la salle virtuelle depuis l’espace Moodle."
@@ -39,12 +39,12 @@
       "end": "20:30",
       "duration": "2h30",
       "type": "Cours",
-      "title": "MBAAG 10.1.2 - Anglais des affaires 26-27",
-      "teacher": "M. IGNACE KPATAKPANI",
+      "title": "MBAAG 9.1.1 — Droit des affaires 26–27",
+      "teacher": "DR PIERRE EDOH GABIAM",
       "status": "pending",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1734",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1719",
       "room": "",
-      "notes": "Séance jumelée avec MBA GP. Accès depuis l’espace Moodle."
+      "notes": "Séance à confirmer."
     },
     {
       "id": "mbaag-2627-w3-03",
@@ -53,12 +53,12 @@
       "end": "20:30",
       "duration": "2h30",
       "type": "Cours",
-      "title": "MBAAG 9.1.1 - Droit des affaires 26-27",
-      "teacher": "DR PIERRE EDOH GABIAM",
-      "status": "pending",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1719",
+      "title": "MBAAG 10.1.2 — Anglais des affaires 26–27",
+      "teacher": "M. IGNACE KPATAKPANI",
+      "status": "confirmed",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1734",
       "room": "",
-      "notes": "La séance pourrait être avancée entre lundi et mardi selon la disponibilité de l’enseignant."
+      "notes": "Accès à la salle virtuelle depuis l’espace Moodle."
     }
   ],
   "past_sessions": [
