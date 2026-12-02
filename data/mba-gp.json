@@ -5,14 +5,14 @@
   "cohort": "Promotion 2026–2027",
   "week_label": "Semaine du 30 novembre au 6 décembre 2026",
   "week_file_label": "semaine_30_06_dec_2026_mba_gp",
-  "updated_label": "27 novembre 2026",
+  "updated_label": "2 décembre 2026",
   "is_new": true,
-  "published_at": "2026-11-20T16:45:00Z",
-  "week_message": "Deux séances prévues cette semaine. Le module avec M. Désiré Taho reste en attente.",
+  "published_at": "2026-12-02T09:46:00Z",
+  "week_message": "La séance d’Anglais de spécialité du jeudi 3 décembre est transformée en travail personnel de l’étudiant (TPE) sans présence du professeur. Le module avec M. Désiré Taho reste en attente.",
   "information_blocks": [
     {
-      "title": "📌 Focus de la semaine : Anglais de spécialité & Enjeux du développement",
-      "text": "Chers auditeurs de MBA Gestion de Projets (GP),\n\n• Jeudi 03/12 (18h00–20h30 GMT) : Anglais de spécialité avec M. Ignace KPATAKPANI (séance commune avec MBA AG).\n• Vendredi 04/12 (18h00–20h30 GMT) : Enjeux et défis du développement avec Prof. Malik SANE.\n• Le module avec M. Désiré TAHO est en attente ; sa date vous sera communiquée.\n• Accès aux cours : rejoignez chaque séance depuis votre espace de cours Moodle, où se trouvent aussi les supports et consignes.",
+      "title": "📌 Focus de la semaine : Anglais (TPE) & Enjeux du développement",
+      "text": "Chers auditeurs de MBA Gestion de Projets (GP),\n\n• Jeudi 03/12 (18h00–20h30 GMT) : Anglais de spécialité avec M. Ignace KPATAKPANI — transformée en Travail Personnel de l'Étudiant (TPE) sans la présence du professeur (travaux, exercices et lectures disponibles dans Moodle).\n• Vendredi 04/12 (18h00–20h30 GMT) : Enjeux et défis du développement avec Prof. Malik SANE.\n• Le module avec M. Désiré TAHO est en attente ; sa date vous sera communiquée.\n• Accès aux cours : rejoignez chaque séance depuis votre espace de cours Moodle, où se trouvent aussi les supports et consignes.",
       "link": "https://formations.cesagonline.com/",
       "link_label": "Accéder à Moodle CESAG"
     }
@@ -24,13 +24,13 @@
       "start": "18:00",
       "end": "20:30",
       "duration": "2h30",
-      "type": "Cours",
-      "title": "MBAGP 10.6.1 - Anglais de spécialité 26-27",
+      "type": "TPE",
+      "title": "MBAGP 10.6.1 — Anglais de spécialité 26–27",
       "teacher": "M. IGNACE KPATAKPANI",
-      "status": "pending",
+      "status": "confirmed",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1734",
       "room": "",
-      "notes": "Séance jumelée avec MBA AG. Accès depuis l’espace Moodle."
+      "notes": "Séance sans la présence du professeur. Les étudiants doivent utiliser ce créneau pour avancer sur les travaux, exercices et lectures déposés par l’enseignant dans Moodle."
     },
     {
       "id": "mbagp-2627-w3-02",
