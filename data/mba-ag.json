@@ -3,62 +3,56 @@
   "program_name": "MBA Administration et Gestion",
   "program_short": "MBA AG",
   "cohort": "Promotion 2026–2027",
-  "week_label": "Semaine du 30 novembre au 6 décembre 2026",
+  "week_label": "30 novembre → 6 décembre 2026",
   "week_file_label": "semaine_30_06_dec_2026_mba_ag",
-  "updated_label": "2 décembre 2026",
+  "updated_label": "4 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-02T09:24:00Z",
-  "week_message": "Les séances d’Anglais des affaires et de Droit des affaires ont été interverties cette semaine.",
+  "published_at": "2026-12-04T14:01:00Z",
+  "week_message": "Trois séances au programme pour la semaine du 30 novembre au 6 décembre 2026. Accès aux salles virtuelles depuis Moodle.",
   "information_blocks": [
     {
-      "title": "📌 Focus de la semaine : Comptabilité, Droit des affaires & Anglais des affaires",
-      "text": "Chers auditeurs de MBA AG,\n\nNote : les séances de Droit des affaires et d'Anglais des affaires ont été interverties cette semaine.\n• Mercredi 02/12 (18h00–20h30 GMT) : Comptabilité générale avec Dr Mouhamadou DIA (confirmée).\n• Jeudi 03/12 (18h00–20h30 GMT) : Droit des affaires avec Dr Pierre Edoh GABIAM (séance à confirmer).\n• Vendredi 04/12 (18h00–20h30 GMT) : Anglais des affaires avec M. Ignace KPATAKPANI (confirmée).\n• Accès aux cours : rejoignez chaque séance depuis votre espace de cours Moodle, où se trouvent aussi les supports et consignes.",
+      "title": "📌 Focus de la semaine : Droit des affaires, Comptabilité & Anglais des affaires",
+      "text": "Chers auditeurs de MBA AG,\n\n• Mardi 01/12 (18h00–20h30 GMT) : Droit des affaires avec Dr Pierre Edoh Gabiam.\n• Mercredi 02/12 (18h00–20h30 GMT) : Comptabilité générale avec Dr Mouhamadou Dia.\n• Vendredi 04/12 (18h00–20h30 GMT) : Anglais des affaires avec M. Ignace Kpatakpani.\n• Accès aux cours : rejoignez chaque séance depuis votre espace de cours Moodle, où se trouvent aussi les supports et consignes.",
       "link": "https://formations.cesagonline.com/",
       "link_label": "Accéder à Moodle CESAG"
     }
   ],
   "sessions": [
     {
-      "id": "mbaag-2627-w3-01",
-      "date": "2026-12-02",
+      "id": "w10-s1",
+      "date": "2026-12-01",
+      "title": "MBA AG – Droit des affaires",
+      "type": "Cours",
+      "teacher": "Dr Pierre Edoh Gabiam",
       "start": "18:00",
       "end": "20:30",
-      "duration": "2h30",
-      "type": "Cours",
-      "title": "MBAAG 9.3.1 — Comptabilité générale 26–27",
-      "teacher": "DR MOUHAMADOU DIA",
-      "status": "confirmed",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1730",
-      "room": "",
-      "notes": "Accès à la salle virtuelle depuis l’espace Moodle."
-    },
-    {
-      "id": "mbaag-2627-w3-02",
-      "date": "2026-12-03",
-      "start": "18:00",
-      "end": "20:30",
-      "duration": "2h30",
-      "type": "Cours",
-      "title": "MBAAG 9.1.1 — Droit des affaires 26–27",
-      "teacher": "DR PIERRE EDOH GABIAM",
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1719",
-      "room": "",
-      "notes": "Séance à confirmer."
+      "room": ""
     },
     {
-      "id": "mbaag-2627-w3-03",
-      "date": "2026-12-04",
+      "id": "w10-s2",
+      "date": "2026-12-02",
+      "title": "MBA AG – Comptabilité générale",
+      "type": "Cours",
+      "teacher": "Dr Mouhamadou Dia",
       "start": "18:00",
       "end": "20:30",
-      "duration": "2h30",
+      "status": "pending",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1730",
+      "room": ""
+    },
+    {
+      "id": "w10-s3",
+      "date": "2026-12-04",
+      "title": "MBA AG – Anglais des affaires",
       "type": "Cours",
-      "title": "MBAAG 10.1.2 — Anglais des affaires 26–27",
-      "teacher": "M. IGNACE KPATAKPANI",
-      "status": "confirmed",
+      "teacher": "M. Ignace Kpatakpani",
+      "start": "18:00",
+      "end": "20:30",
+      "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1734",
-      "room": "",
-      "notes": "Accès à la salle virtuelle depuis l’espace Moodle."
+      "room": ""
     }
   ],
   "past_sessions": [
