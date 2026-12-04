@@ -3,24 +3,24 @@
   "program_name": "MBA Gestion de Projets",
   "program_short": "MBA GP",
   "cohort": "Promotion 2026–2027",
-  "week_label": "30 novembre → 6 décembre 2026",
-  "week_file_label": "semaine_30_06_dec_2026_mba_gp",
+  "week_label": "7 décembre → 13 décembre 2026",
+  "week_file_label": "semaine_07_13_dec_2026_mba_gp",
   "updated_label": "4 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-04T14:04:00Z",
-  "week_message": "Trois séances au programme pour la semaine du 30 novembre au 6 décembre 2026. Accès aux salles virtuelles depuis Moodle.",
+  "published_at": "2026-12-04T15:54:00Z",
+  "week_message": "Trois séances au programme pour la semaine du 7 au 13 décembre 2026. Accès aux salles virtuelles depuis Moodle.",
   "information_blocks": [
     {
       "title": "📌 Focus de la semaine : Administration publique & Anglais des affaires",
-      "text": "Chers auditeurs de MBA Gestion de Projets (GP),\n\n• Mardi 01/12 (18h00–20h30 GMT) : Principes et enjeux de l’administration publique avec M. Jérôme DANDJINOU.\n• Jeudi 03/12 (18h00–20h30 GMT) : Principes et enjeux de l’administration publique avec M. Jérôme DANDJINOU.\n• Vendredi 04/12 (18h00–20h30 GMT) : Anglais des affaires avec M. Ignace KPATAKPANI (séance jumelée avec MBA AG 26–27).\n• Accès aux cours : rejoignez chaque séance depuis votre espace de cours Moodle, où se trouvent aussi les supports et consignes.",
+      "text": "Chers auditeurs de MBA Gestion de Projets (GP),\n\n• Mardi 08/12 (18h00–20h30 GMT) : Principes et enjeux de l’administration publique avec M. Jérôme Dandjinou.\n• Jeudi 10/12 (18h00–20h30 GMT) : Principes et enjeux de l’administration publique avec M. Jérôme Dandjinou.\n• Vendredi 11/12 (18h00–20h30 GMT) : Anglais des affaires avec M. Ignace Kpatakpani (séance jumelée avec MBA AG 26–27).\n• Accès aux cours : rejoignez chaque séance depuis votre espace de cours Moodle, où se trouvent aussi les supports et consignes.",
       "link": "https://formations.cesagonline.com/",
       "link_label": "Accéder à Moodle CESAG"
     }
   ],
   "sessions": [
     {
-      "id": "w10-s1",
-      "date": "2026-12-01",
+      "id": "w11-s1",
+      "date": "2026-12-08",
       "title": "MBA GP – Principes et enjeux de l’administration publique",
       "type": "Cours",
       "teacher": "M. JEROME DANDJINOU",
@@ -31,8 +31,8 @@
       "room": ""
     },
     {
-      "id": "w10-s2",
-      "date": "2026-12-03",
+      "id": "w11-s2",
+      "date": "2026-12-10",
       "title": "MBA GP – Principes et enjeux de l’administration publique",
       "type": "Cours",
       "teacher": "M. JEROME DANDJINOU",
@@ -43,8 +43,8 @@
       "room": ""
     },
     {
-      "id": "w10-s3",
-      "date": "2026-12-04",
+      "id": "w11-s3",
+      "date": "2026-12-11",
       "title": "MBA GP – Anglais des affaires",
       "type": "Cours",
       "teacher": "M. IGNACE KPATAKPANI",

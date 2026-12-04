@@ -3,24 +3,24 @@
   "program_name": "MBA Management Stratégique du Capital Humain",
   "program_short": "MBA MSCH",
   "cohort": "Promotion 2026–2027",
-  "week_label": "30 novembre → 6 décembre 2026",
-  "week_file_label": "semaine_30_06_dec_2026_mba_msch",
+  "week_label": "7 décembre → 13 décembre 2026",
+  "week_file_label": "semaine_07_13_dec_2026_mba_msch",
   "updated_label": "4 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-04T15:46:00Z",
-  "week_message": "Deux séances reconduites cette semaine (Comptabilité générale mardi et Conventions internationales du travail jeudi). L’accès aux salles se fait depuis l’espace Moodle de chaque cours.",
+  "published_at": "2026-12-04T15:54:00Z",
+  "week_message": "Deux séances reconduites pour la semaine du 7 au 13 décembre 2026 (Comptabilité générale mardi et Conventions internationales du travail jeudi). L’accès aux salles se fait depuis l’espace Moodle de chaque cours.",
   "information_blocks": [
     {
-      "title": "📌 Rythme des prochaines semaines (Séances 3, 4 et 5)",
-      "text": "Chers auditeurs de MBA MSCH,\n\nCette semaine : Comptabilité générale le mardi 1er décembre (séance 3) et Conventions internationales sur le travail le jeudi 3 décembre (séance 3), de 18h00 à 20h30 GMT.\n\nCalendrier des prochaines semaines :\n\n• TOUS LES MARDIS (18h00–20h30 GMT) : Cours de « Comptabilité générale » avec Dr Mouhamadou DIA.\n  - Séance 3 : Mardi 1er décembre 2026\n  - Séance 4 : Mardi 8 décembre 2026\n  - Séance 5 : Mardi 15 décembre 2026 (Clôture du module)\n\n• JEUDIS SUIVANTS (18h00–20h30 GMT) : Cours de « Conventions internationales sur le travail » avec M. Baba Soma KONE.\n  - Séance 3 : Jeudi 3 décembre 2026\n  - Séance 4 : Jeudi 10 décembre 2026\n  - Séance 5 : Jeudi 17 décembre 2026 (Clôture du module)\n\n📝 Consignes de travail obligatoires :\n1. Travaux & Exercices : Assurez-vous de vérifier et finaliser les travaux donnés par les professeurs sur Moodle.\n2. Quiz d'auto-évaluation : Réalisez vos quiz préparatoires obligatoires avant chaque cours en direct.\n3. Forums de discussion : Participez activement aux échanges sur chaque module.\n4. Ponctualité : Début impératif des cours à 18h00 GMT précises.",
+      "title": "📌 Focus de la semaine : Comptabilité générale & Conventions internationales du travail",
+      "text": "Chers auditeurs de MBA MSCH,\n\nCette semaine : Comptabilité générale le mardi 8 décembre (séance 4) et Conventions internationales du travail le jeudi 10 décembre (séance 4), de 18h00 à 20h30 GMT.\n\nCalendrier à venir :\n• Mardi 15 décembre 2026 (18h00–20h30 GMT) : Comptabilité générale (Séance 5 — Clôture du module)\n• Jeudi 17 décembre 2026 (18h00–20h30 GMT) : Conventions internationales du travail (Séance 5 — Clôture du module)\n\n📝 Consignes : vérifiez vos travaux, quiz préparatoires et forums sur Moodle avant chaque cours en direct.",
       "link": "https://formations.cesagonline.com/",
       "link_label": "Accéder à la plateforme Moodle CESAG"
     }
   ],
   "sessions": [
     {
-      "id": "mbamsch-2627-w3-01",
-      "date": "2026-12-01",
+      "id": "w11-s1",
+      "date": "2026-12-08",
       "start": "18:00",
       "end": "20:30",
       "duration": "2h30",
@@ -33,8 +33,8 @@
       "notes": "Accès à la salle virtuelle depuis l’espace Moodle."
     },
     {
-      "id": "mbamsch-2627-w3-02",
-      "date": "2026-12-03",
+      "id": "w11-s2",
+      "date": "2026-12-10",
       "start": "18:00",
       "end": "20:30",
       "duration": "2h30",
