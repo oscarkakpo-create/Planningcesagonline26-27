@@ -5,14 +5,14 @@
   "cohort": "Promotion 2026–2027",
   "week_label": "7 décembre → 13 décembre 2026",
   "week_file_label": "semaine_07_13_dec_2026_mba_ag",
-  "updated_label": "4 décembre 2026",
+  "updated_label": "8 décembre 2026",
   "is_new": true,
   "published_at": "2026-12-04T15:54:00Z",
   "week_message": "Trois séances au programme pour la semaine du 7 au 13 décembre 2026. Accès aux salles virtuelles depuis Moodle.",
   "information_blocks": [
     {
       "title": "📌 Focus de la semaine : Droit des affaires, Comptabilité & Anglais des affaires",
-      "text": "Chers auditeurs de MBA AG,\n\n• Mardi 08/12 (18h00–20h30 GMT) : Droit des affaires avec Dr Pierre Edoh Gabiam.\n• Mercredi 09/12 (18h00–20h30 GMT) : Comptabilité générale avec Dr Mouhamadou Dia.\n• Vendredi 11/12 (18h00–20h30 GMT) : Anglais des affaires avec M. Ignace Kpatakpani.\n• Accès aux cours : rejoignez chaque séance depuis votre espace de cours Moodle, où se trouvent aussi les supports et consignes.",
+      "text": "Chers auditeurs de MBA AG,\n\n• Mardi 08/12 (18h00–20h30 GMT) : Droit des affaires avec Dr Pierre Edoh Gabiam.\n• Mercredi 09/12 (18h00–20h30 GMT) : Comptabilité générale avec Dr Mouhamadou Dia.\n• Vendredi 11/12 (18h00–20h30 GMT) : Anglais des affaires : travail individuel pour avancer sur vos travaux, sans rencontre avec M. Ignace Kpatakpani.\n• Accès aux cours : rejoignez chaque séance depuis votre espace de cours Moodle, où se trouvent aussi les supports et consignes.",
       "link": "https://formations.cesagonline.com/",
       "link_label": "Accéder à Moodle CESAG"
     }
@@ -45,14 +45,15 @@
     {
       "id": "w11-s3",
       "date": "2026-12-11",
-      "title": "MBA AG – Anglais des affaires",
-      "type": "Cours",
-      "teacher": "M. Ignace Kpatakpani",
+      "title": "MBA AG – Anglais des affaires (travail individuel)",
+      "type": "TPE",
+      "teacher": "Sans la présence de l’enseignant",
       "start": "18:00",
       "end": "20:30",
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1734",
-      "room": ""
+      "room": "",
+      "notes": "Pas de rencontre avec M. Kpatakpani : travail individuel pour avancer sur vos travaux."
     }
   ],
   "past_sessions": [
