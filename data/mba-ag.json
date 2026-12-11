@@ -3,24 +3,24 @@
   "program_name": "MBA Administration et Gestion",
   "program_short": "MBA AG",
   "cohort": "Promotion 2026–2027",
-  "week_label": "7 décembre → 13 décembre 2026",
-  "week_file_label": "semaine_07_13_dec_2026_mba_ag",
-  "updated_label": "4 décembre 2026",
+  "week_label": "14 décembre → 20 décembre 2026",
+  "week_file_label": "semaine_14_20_dec_2026_mba_ag",
+  "updated_label": "11 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-04T15:54:00Z",
-  "week_message": "Trois séances au programme pour la semaine du 7 au 13 décembre 2026. Accès aux salles virtuelles depuis Moodle.",
+  "published_at": "2026-12-11T15:22:00Z",
+  "week_message": "Quatre séances au programme pour la semaine du 14 au 20 décembre 2026. Accès aux salles virtuelles depuis Moodle.",
   "information_blocks": [
     {
-      "title": "📌 Focus de la semaine : Droit des affaires, Comptabilité & Anglais des affaires",
-      "text": "Chers auditeurs de MBA AG,\n\n• Mardi 08/12 (18h00–20h30 GMT) : Droit des affaires avec Dr Pierre Edoh Gabiam.\n• Mercredi 09/12 (18h00–20h30 GMT) : Comptabilité générale avec Dr Mouhamadou Dia.\n• Vendredi 11/12 (18h00–20h30 GMT) : Anglais des affaires avec M. Ignace Kpatakpani.\n• Accès aux cours : rejoignez chaque séance depuis votre espace de cours Moodle, où se trouvent aussi les supports et consignes.",
+      "title": "📌 Focus de la semaine : Droit, Comptabilité, Comptabilité & fiscalité, Anglais",
+      "text": "Chers auditeurs de MBA AG,\n\n• Mardi 15/12 (18h00–20h30 GMT) : Droit des affaires avec Dr Pierre Edoh Gabiam.\n• Mercredi 16/12 (18h00–20h30 GMT) : Comptabilité générale avec Dr Mouhamadou Dia.\n• Jeudi 17/12 (18h00–20h30 GMT) : Comptabilité et fiscalité avec M. Samson Ola Touji.\n• Vendredi 18/12 (18h00–20h30 GMT) : Anglais des affaires avec M. Ignace Kpatakpani (séance jumelée avec MBA GP 26–27).\n• Accès aux cours : rejoignez chaque séance depuis votre espace de cours Moodle, où se trouvent aussi les supports et consignes.",
       "link": "https://formations.cesagonline.com/",
       "link_label": "Accéder à Moodle CESAG"
     }
   ],
   "sessions": [
     {
-      "id": "w11-s1",
-      "date": "2026-12-08",
+      "id": "w12-s1",
+      "date": "2026-12-15",
       "title": "MBA AG – Droit des affaires",
       "type": "Cours",
       "teacher": "Dr Pierre Edoh Gabiam",
@@ -31,8 +31,8 @@
       "room": ""
     },
     {
-      "id": "w11-s2",
-      "date": "2026-12-09",
+      "id": "w12-s2",
+      "date": "2026-12-16",
       "title": "MBA AG – Comptabilité générale",
       "type": "Cours",
       "teacher": "Dr Mouhamadou Dia",
@@ -43,8 +43,21 @@
       "room": ""
     },
     {
-      "id": "w11-s3",
-      "date": "2026-12-11",
+      "id": "w12-s3",
+      "date": "2026-12-17",
+      "title": "MBA AG – Comptabilité et fiscalité",
+      "type": "Cours",
+      "teacher": "M. Samson Ola Touji",
+      "start": "18:00",
+      "end": "20:30",
+      "status": "pending",
+      "moodle": "",
+      "room": "",
+      "notes": "Accès depuis votre Tableau de bord Moodle (Mes cours)."
+    },
+    {
+      "id": "w12-s4",
+      "date": "2026-12-18",
       "title": "MBA AG – Anglais des affaires",
       "type": "Cours",
       "teacher": "M. Ignace Kpatakpani",
@@ -52,7 +65,8 @@
       "end": "20:30",
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1734",
-      "room": ""
+      "room": "",
+      "notes": "Séance jumelée avec MBA GP 26–27."
     }
   ],
   "past_sessions": [
