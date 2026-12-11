@@ -3,48 +3,36 @@
   "program_name": "MBA Gestion de Projets",
   "program_short": "MBA GP",
   "cohort": "Promotion 2026–2027",
-  "week_label": "7 décembre → 13 décembre 2026",
-  "week_file_label": "semaine_07_13_dec_2026_mba_gp",
-  "updated_label": "8 décembre 2026",
+  "week_label": "14 décembre → 20 décembre 2026",
+  "week_file_label": "semaine_14_20_dec_2026_mba_gp",
+  "updated_label": "11 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-04T15:54:00Z",
-  "week_message": "Trois séances au programme pour la semaine du 7 au 13 décembre 2026. Accès aux salles virtuelles depuis Moodle.",
+  "published_at": "2026-12-11T15:30:00Z",
+  "week_message": "Deux séances au programme cette semaine : Enjeux et défis du développement (lundi 14) et Anglais des affaires (vendredi 18, jumelé avec MBA AG). Le module Principes et enjeux de l’administration publique est terminé : finalisez vos quiz avant les examens finaux qui pourraient avoir lieu la semaine suivante (les modalités vous seront précisées).",
   "information_blocks": [
     {
-      "title": "📌 Focus de la semaine : Administration publique & Anglais des affaires",
-      "text": "Chers auditeurs de MBA Gestion de Projets (GP),\n\n• Mardi 08/12 (18h00–20h30 GMT) : Principes et enjeux de l’administration publique avec M. Jérôme Dandjinou.\n• Jeudi 10/12 (18h00–20h30 GMT) : Principes et enjeux de l’administration publique avec M. Jérôme Dandjinou.\n• Vendredi 11/12 (18h00–20h30 GMT) : Anglais des affaires avec M. Ignace Kpatakpani (MBA GP uniquement).\n• Accès aux cours : rejoignez chaque séance depuis votre espace de cours Moodle, où se trouvent aussi les supports et consignes.",
+      "title": "📌 Focus de la semaine : Enjeux du développement, Anglais & Préparation aux examens",
+      "text": "Chers auditeurs de MBA Gestion de Projets (GP),\n\n• Lundi 14/12 (18h00–20h30 GMT) : Enjeux et défis du développement avec Prof. Malik SANE.\n• Vendredi 18/12 (18h00–20h30 GMT) : Anglais des affaires avec M. Ignace KPATAKPANI (séance jumelée avec MBA AG 26–27).\n\n📝 Module terminé & Examens finaux :\nVous avez terminé le module « Principes et enjeux de l’administration publique ». Vous êtes invités à finaliser l’ensemble de vos quiz sur Moodle avant les examens finaux qui pourraient avoir lieu la semaine suivante (les modalités vous seront communiquées).",
       "link": "https://formations.cesagonline.com/",
       "link_label": "Accéder à Moodle CESAG"
     }
   ],
   "sessions": [
     {
-      "id": "w11-s1",
-      "date": "2026-12-08",
-      "title": "MBA GP – Principes et enjeux de l’administration publique",
+      "id": "w12-s1",
+      "date": "2026-12-14",
+      "title": "MBAGP 9.1.1 - Enjeux et défis du développement 26-27",
       "type": "Cours",
-      "teacher": "M. JEROME DANDJINOU",
+      "teacher": "PROF. MALIK SANE",
       "start": "18:00",
       "end": "20:30",
       "status": "pending",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1778",
+      "moodle": "https://formations.cesagonline.com/course/view.php?id=1779",
       "room": ""
     },
     {
-      "id": "w11-s2",
-      "date": "2026-12-10",
-      "title": "MBA GP – Principes et enjeux de l’administration publique",
-      "type": "Cours",
-      "teacher": "M. JEROME DANDJINOU",
-      "start": "18:00",
-      "end": "20:30",
-      "status": "pending",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1778",
-      "room": ""
-    },
-    {
-      "id": "w11-s3",
-      "date": "2026-12-11",
+      "id": "w12-s2",
+      "date": "2026-12-18",
       "title": "MBA GP – Anglais des affaires",
       "type": "Cours",
       "teacher": "M. IGNACE KPATAKPANI",
@@ -53,7 +41,7 @@
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1734",
       "room": "",
-      "notes": "Séance avec M. Kpatakpani réservée au MBA GP. Préparez la séance 1 (Lesson 1) du Student Learning Guide."
+      "notes": "Séance jumelée avec MBA AG 26–27."
     }
   ],
   "past_sessions": [
