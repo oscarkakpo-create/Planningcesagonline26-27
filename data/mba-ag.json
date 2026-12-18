@@ -3,70 +3,37 @@
   "program_name": "MBA Administration et Gestion",
   "program_short": "MBA AG",
   "cohort": "Promotion 2026–2027",
-  "week_label": "14 décembre → 20 décembre 2026",
-  "week_file_label": "semaine_14_20_dec_2026_mba_ag",
-  "updated_label": "11 décembre 2026",
+  "week_label": "21 décembre → 27 décembre 2026",
+  "week_file_label": "semaine_21_27_dec_2026_mba_ag",
+  "updated_label": "18 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-11T15:22:00Z",
-  "week_message": "Quatre séances au programme pour la semaine du 14 au 20 décembre 2026. Accès aux salles virtuelles depuis Moodle.",
+  "published_at": "2026-12-18T13:10:00Z",
+  "week_message": "Une séance prévue cette semaine : Management interculturel mercredi 23 décembre (jumelée avec MBA MSCH 26–27). Accès aux salles virtuelles depuis Moodle. ❄️ Joyeuses fêtes de fin d’année !",
   "information_blocks": [
     {
-      "title": "📌 Focus de la semaine : Droit, Comptabilité, Comptabilité & fiscalité, Anglais",
-      "text": "Chers auditeurs de MBA AG,\n\n• Mardi 15/12 (18h00–20h30 GMT) : Droit des affaires avec Dr Pierre Edoh Gabiam.\n• Mercredi 16/12 (18h00–20h30 GMT) : Comptabilité générale avec Dr Mouhamadou Dia.\n• Jeudi 17/12 (18h00–20h30 GMT) : Comptabilité et fiscalité avec M. Samson Koffi.\n• Vendredi 18/12 (18h00–20h30 GMT) : Anglais des affaires avec M. Ignace Kpatakpani (séance jumelée avec MBA GP 26–27).\n• Accès aux cours : rejoignez chaque séance depuis votre espace de cours Moodle, où se trouvent aussi les supports et consignes.",
+      "title": "📌 Focus de la semaine : Management interculturel (jumelée avec MBA MSCH)",
+      "text": "Chers auditeurs de MBA AG,\n\n• Mercredi 23/12 (18h00–20h30 GMT) : Management interculturel avec Mme Ichola Laniba Issimatou (séance jumelée avec MBA MSCH 26–27).\n• Accès aux cours : rejoignez votre salle virtuelle directement depuis votre Tableau de bord Moodle (Mes cours).",
       "link": "https://formations.cesagonline.com/",
       "link_label": "Accéder à Moodle CESAG"
+    },
+    {
+      "title": "❄️✨ Ambiance de fin d’année — Belles fêtes à toutes et à tous !",
+      "text": "❄️ ❄️ ❄️ En cette période de fin d’année, toute l’équipe CESAG Online vous adresse ses meilleurs vœux de sérénité, de réussite académique et de très belles fêtes ! Profitez de cette semaine allégée pour consolider vos acquis et vos quiz sur Moodle. ❄️ ❄️ ❄️"
     }
   ],
   "sessions": [
     {
-      "id": "w12-s1",
-      "date": "2026-12-15",
-      "title": "MBA AG – Droit des affaires",
+      "id": "w13-s1",
+      "date": "2026-12-23",
+      "title": "MBA AG – Management interculturel",
       "type": "Cours",
-      "teacher": "Dr Pierre Edoh Gabiam",
-      "start": "18:00",
-      "end": "20:30",
-      "status": "pending",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1719",
-      "room": ""
-    },
-    {
-      "id": "w12-s2",
-      "date": "2026-12-16",
-      "title": "MBA AG – Comptabilité générale",
-      "type": "Cours",
-      "teacher": "Dr Mouhamadou Dia",
-      "start": "18:00",
-      "end": "20:30",
-      "status": "pending",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1730",
-      "room": ""
-    },
-    {
-      "id": "w12-s3",
-      "date": "2026-12-17",
-      "title": "MBA AG – Comptabilité et fiscalité",
-      "type": "Cours",
-      "teacher": "M. SAMSON KOFFI",
+      "teacher": "Mme Ichola Laniba Issimatou",
       "start": "18:00",
       "end": "20:30",
       "status": "pending",
       "moodle": "",
       "room": "",
-      "notes": "Accès depuis votre Tableau de bord Moodle (Mes cours)."
-    },
-    {
-      "id": "w12-s4",
-      "date": "2026-12-18",
-      "title": "MBA AG – Anglais des affaires",
-      "type": "Cours",
-      "teacher": "M. Ignace Kpatakpani",
-      "start": "18:00",
-      "end": "20:30",
-      "status": "pending",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1734",
-      "room": "",
-      "notes": "Séance jumelée avec MBA GP 26–27."
+      "notes": "Séance jumelée avec MBA MSCH 26–27. Accès depuis votre Tableau de bord Moodle (Mes cours)."
     }
   ],
   "past_sessions": [

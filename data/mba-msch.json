@@ -3,48 +3,37 @@
   "program_name": "MBA Management Stratégique du Capital Humain",
   "program_short": "MBA MSCH",
   "cohort": "Promotion 2026–2027",
-  "week_label": "14 décembre → 20 décembre 2026",
-  "week_file_label": "semaine_14_20_dec_2026_mba_msch",
-  "updated_label": "11 décembre 2026",
+  "week_label": "21 décembre → 27 décembre 2026",
+  "week_file_label": "semaine_21_27_dec_2026_mba_msch",
+  "updated_label": "18 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-11T15:33:00Z",
-  "week_message": "Deux séances reconduites pour la semaine du 14 au 20 décembre 2026 (Comptabilité générale mardi 15 et Conventions internationales sur le travail jeudi 17). L’accès aux salles se fait depuis l’espace Moodle de chaque cours.",
+  "published_at": "2026-12-18T13:10:00Z",
+  "week_message": "Une séance prévue cette semaine : Management interculturel mercredi 23 décembre (jumelée avec MBA AG 26–27). L’accès aux salles se fait depuis Moodle. ❄️ Joyeuses fêtes de fin d’année !",
   "information_blocks": [
     {
-      "title": "📌 Focus de la semaine : Comptabilité générale & Conventions internationales du travail",
-      "text": "Chers auditeurs de MBA MSCH,\n\nCette semaine : Comptabilité générale le mardi 15 décembre (séance 5 — clôture du module) avec Dr Mouhamadou Dia et Conventions internationales sur le travail le jeudi 17 décembre (séance 5 — clôture du module) avec M. Baba Soma Koné, de 18h00 à 20h30 GMT.\n\n📝 Consignes : vérifiez vos travaux, quiz préparatoires et forums sur Moodle avant chaque cours en direct.",
+      "title": "📌 Focus de la semaine : Management interculturel (jumelée avec MBA AG)",
+      "text": "Chers auditeurs de MBA MSCH,\n\n• Mercredi 23/12 (18h00–20h30 GMT) : Management interculturel avec Mme Ichola Laniba Issimatou (séance jumelée avec MBA AG 26–27).\n• Accès aux cours : rejoignez votre salle virtuelle directement depuis votre Tableau de bord Moodle (Mes cours).",
       "link": "https://formations.cesagonline.com/",
       "link_label": "Accéder à la plateforme Moodle CESAG"
+    },
+    {
+      "title": "❄️✨ Ambiance de fin d’année — Belles fêtes à toutes et à tous !",
+      "text": "❄️ ❄️ ❄️ En cette fin d’année, toute l’équipe CESAG Online vous souhaite de joyeuses fêtes, beaucoup de réussite et une belle continuité dans votre parcours ! ❄️ ❄️ ❄️"
     }
   ],
   "sessions": [
     {
-      "id": "w12-s1",
-      "date": "2026-12-15",
+      "id": "w13-s1",
+      "date": "2026-12-23",
       "start": "18:00",
       "end": "20:30",
-      "duration": "2h30",
       "type": "Cours",
-      "title": "MBAMSCH 9.1.1 - Comptabilité générale 26-27",
-      "teacher": "DR MOUHAMADOU DIA",
+      "title": "MBA MSCH – Management interculturel",
+      "teacher": "Mme Ichola Laniba Issimatou",
       "status": "pending",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1841",
+      "moodle": "",
       "room": "",
-      "notes": "Accès à la salle virtuelle depuis l’espace Moodle."
-    },
-    {
-      "id": "w12-s2",
-      "date": "2026-12-17",
-      "start": "18:00",
-      "end": "20:30",
-      "duration": "2h30",
-      "type": "Cours",
-      "title": "MBAMSCH 9.3.1 - Conventions internationales sur le travail 26-27",
-      "teacher": "M. BABA SOMA KONE",
-      "status": "pending",
-      "moodle": "https://formations.cesagonline.com/course/view.php?id=1842",
-      "room": "",
-      "notes": "Accès à la salle virtuelle depuis l’espace Moodle."
+      "notes": "Séance jumelée avec MBA AG 26–27. Accès depuis votre Tableau de bord Moodle (Mes cours)."
     }
   ],
   "past_sessions": [
