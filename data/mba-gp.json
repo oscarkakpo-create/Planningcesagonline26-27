@@ -3,16 +3,16 @@
   "program_name": "MBA Gestion de Projets",
   "program_short": "MBA GP",
   "cohort": "Promotion 2026–2027",
-  "week_label": "21 décembre → 27 décembre 2026",
-  "week_file_label": "semaine_21_27_dec_2026_mba_gp",
-  "updated_label": "18 décembre 2026",
+  "week_label": "28 décembre 2026 → 3 janvier 2027",
+  "week_file_label": "semaine_28_dec_03_janv_2027_mba_gp",
+  "updated_label": "24 décembre 2026",
   "is_new": true,
-  "published_at": "2026-12-18T13:10:00Z",
-  "week_message": "Une seule séance au programme cette semaine : Enjeux et défis du développement lundi 21 décembre. Accès aux salles virtuelles depuis Moodle. ❄️ Joyeuses fêtes de fin d’année !",
+  "published_at": "2026-12-24T16:54:04Z",
+  "week_message": "Une séance prévue cette semaine : Enjeux et défis du développement lundi 28 décembre. Accès aux salles virtuelles depuis Moodle. ❄️ Joyeuses fêtes de fin d’année !",
   "information_blocks": [
     {
       "title": "📌 Focus de la semaine : Enjeux et défis du développement",
-      "text": "Chers auditeurs de MBA Gestion de Projets (GP),\n\n• Lundi 21/12 (18h00–20h30 GMT) : Enjeux et défis du développement avec Prof. Malik Sané.\n• Aucune autre séance n’est programmée cette semaine.\n• Accès aux cours : rejoignez votre salle virtuelle depuis votre espace de cours Moodle.",
+      "text": "Chers auditeurs de MBA Gestion de Projets (GP),\n\n• Lundi 28/12 (18h00–20h30 GMT) : Enjeux et défis du développement avec Prof. Malick Sané.\n• Accès aux cours : rejoignez votre salle virtuelle depuis votre espace de cours Moodle.",
       "link": "https://formations.cesagonline.com/",
       "link_label": "Accéder à Moodle CESAG"
     },
@@ -23,16 +23,16 @@
   ],
   "sessions": [
     {
-      "id": "w13-s1",
-      "date": "2026-12-21",
+      "id": "w14-s1",
+      "date": "2026-12-28",
       "title": "Enjeux et défis du développement",
       "type": "Cours",
-      "teacher": "Prof. Malik Sané",
+      "teacher": "Prof. Malick Sané",
       "start": "18:00",
       "end": "20:30",
       "status": "pending",
       "moodle": "https://formations.cesagonline.com/course/view.php?id=1779",
-      "room": ""
+      "room": "https://formations.cesagonline.com/mod/bigbluebuttonbn/view.php?id=44379"
     }
   ],
   "past_sessions": [
